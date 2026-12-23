@@ -60,9 +60,9 @@ I enjoy exploring how software can be structured to make it easier to understand
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
-| [**FarmTech Backend**](https://github.com/itu-itis21-gursu20/farmtech-backend) | Agricultural management API with an AI assistant and farmer–engineer workflows. | Node.js · MongoDB · GPT integration |
-| [**Spring Boot Examples**](https://github.com/itu-itis21-gursu20/JAVA-SPRING-BOOT-PROJECTS) | Collection of Java backend examples covering data access, security, authentication, and ORM. | Java · Spring Boot · JPA · Hibernate |
-| [**Node.js Microservices**](https://github.com/itu-itis21-gursu20/nodejs_microservice) | E-commerce microservices example with a gateway and separate customer, product, and shopping services. | Node.js · Docker Compose |
-| [**MatchApp**](https://github.com/itu-itis21-gursu20/MatchApp) | Real-time web application with a REST API and bidirectional communication. | React · Node.js · MongoDB · Socket.IO |
-| [**Drone Rental Platform**](https://github.com/itu-itis21-gursu20/baykar-rent-drone-project) | Web application for managing drone listings, rental bookings, and user accounts. | Python · Django · PostgreSQL |
-| [**Sales Management System**](https://github.com/itu-itis21-gursu20/Sales-Rep-Website-Project-with-Java-Springboot) | Sales management web application built with a layered MVC architecture. | Java · Spring Boot · Thymeleaf · H2 |
+| [**FarmTech API**](https://github.com/itu-itis21-gursu20/farmtech) | Agriculture management API with modular use cases, an AI assistant, and automated tests. [Additional backend implementation](https://github.com/itu-itis21-gursu20/farmtech-backend). | Node.js · MongoDB · OpenAI |
+| [**Node.js Microservices**](https://github.com/itu-itis21-gursu20/nodejs-microservices) | E-commerce microservices example with a gateway and separate customer, product, and shopping services. | Node.js · RabbitMQ · Docker Compose |
+| [**Spring Boot Examples**](https://github.com/itu-itis21-gursu20/spring-boot-examples) | Collection of Java backend examples covering data access, security, authentication, and ORM. | Java · Spring Boot · JPA · Hibernate |
+| [**MatchApp**](https://github.com/itu-itis21-gursu20/match-app) | Real-time web application with a REST API and bidirectional communication. | React · Node.js · MongoDB · Socket.IO |
+| [**Drone Rental Platform**](https://github.com/itu-itis21-gursu20/drone-rental-platform) | Web application for managing drone listings, rental bookings, and user accounts. | Python · Django · PostgreSQL |
+| [**Sales Management System**](https://github.com/itu-itis21-gursu20/sales-management-system) | Sales management web application built with a layered MVC architecture. | Java · Spring Boot · Thymeleaf · H2 |
